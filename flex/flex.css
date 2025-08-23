@@ -1,0 +1,137 @@
+* {
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    color: whitesmoke;
+}
+
+.tesla {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 1500px;
+    background-color: grey;
+}
+
+.marie {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 1500px;
+    background-color: rgb(169, 47, 47);
+}
+
+.sh {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    border-radius: 10px;
+    padding: 20px;
+    max-width: 1500px;
+    background-color: rgb(65, 18, 208);
+}
+
+.tesla_img img {
+    border-radius: 8px;
+    width: 500px;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.2s ease;
+}
+.tesla_img img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 15px black;
+}
+
+.marie_img img {
+    border-radius: 8px;
+    width: 500px;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.2s ease;
+
+}
+.marie_img img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 15px black;
+}
+
+.sh_img img {
+    border-radius: 8px;
+    width: 500px;
+    height: 250px;
+    transition: transform 0.2s ease;
+
+}
+.sh_img img:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 15px black;
+}
+
+.tesla_img audio {
+    display: block;
+    margin: 10px ;
+}
+
+.marie_img audio {
+    display: block;
+    margin: 10px;
+}
+
+.sh_img audio {
+    display: block;
+    margin: 10px;
+}
+
+.tesla_video video {
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.marie_video video {
+    border-radius: 8px;
+    margin-bottom: 30px;
+}
+
+.sh_video video {
+    border-radius: 8px;
+    margin-bottom: 30px;
+
+}
+
+.tesla_details h2 {
+    color: black;
+    margin-bottom: 10px;
+}
+
+.marie_details h2 {
+    color: black;
+    margin-bottom: 10px;
+}
+
+.sh_details h2 {
+    color: black;
+    margin-bottom: 10px;
+}
+
+.tesla_details p {
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.marie_details p {
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+.sh_details p {
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+
